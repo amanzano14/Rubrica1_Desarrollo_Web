@@ -1,0 +1,1 @@
+console.log("Página de biografía cargada correctamente");

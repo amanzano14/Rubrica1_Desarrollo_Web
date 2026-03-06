@@ -1,0 +1,43 @@
+.hero{
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("../img/Diomedes.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+.perfil{
+width:150px;
+border-radius:50%;
+border:4px solid white;
+}
+
+.logro{
+border:none;
+border-radius:15px;
+transition:0.3s;
+}
+
+.logro:hover{
+transform:translateY(-10px);
+box-shadow:0px 10px 25px rgba(0,0,0,0.2);
+}
+
+.galeria{
+border-radius:10px;
+transition:0.3s;
+}
+
+.galeria:hover{
+transform:scale(1.05);
+}
+
+.biografia{
+text-align: justify;
+line-height: 1.8;
+font-size: 18px;
+}
